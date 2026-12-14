@@ -10,28 +10,26 @@
 header,main,footer{max-width:1040px;margin:auto;padding-left:clamp(20px,5vw,48px);padding-right:clamp(20px,5vw,48px)}
 header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:24px;padding-bottom:20px;border-bottom:1px solid var(--line)}.brand{font-weight:600;font-size:16px;letter-spacing:-.02em}.date{font-size:12px;color:var(--muted)}
 main{padding-top:34px;padding-bottom:24px}h1{font-size:clamp(30px,4.4vw,45px);line-height:1.12;letter-spacing:-.045em;font-weight:600;margin:0 0 12px;max-width:800px;text-wrap:balance}
-.priority{font-size:clamp(17px,2vw,21px);font-weight:600;margin:0 0 8px;letter-spacing:-.02em}.intro{font-size:15px;color:var(--muted);margin:0 0 24px}
+.intro{font-size:15px;color:var(--muted);margin:0 0 24px;max-width:820px}.intro strong{color:var(--ink);font-weight:600}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line);border-radius:20px;overflow:hidden}.grid article{padding:18px 22px;min-width:0}.grid article:nth-child(odd){border-right:1px solid var(--line)}.grid article:nth-child(-n+2){border-bottom:1px solid var(--line)}h2{font-size:14px;font-weight:650;letter-spacing:-.01em;margin:0 0 6px}.grid p{font-size:15px;margin:0;line-height:1.45}
-.risk{margin:18px 0 0;font-size:14px;color:var(--muted)}.risk strong{color:var(--ink)}.status{font-size:14px;margin:7px 0 0}.daily{display:flex;gap:14px 20px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:24px;padding-top:18px;align-items:baseline}.daily h2{margin:0}.daily a{font-size:13px}.links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px;margin:20px 0 0;font-size:14px}.primary{background:#111;color:white;text-decoration:none;padding:10px 16px;border-radius:10px;font-weight:600}.primary:hover{background:#333}footer{font-size:11px;color:var(--muted);padding-bottom:20px}
-@media(max-width:560px){header{padding-top:18px;padding-bottom:14px}main{padding-top:22px}.grid article{padding:13px 12px}.grid p{font-size:13px}.grid h2{font-size:13px}.date{font-size:11px}.intro{margin-bottom:18px}.daily{gap:9px 14px}.links{gap:12px 16px}}
+.links{display:flex;margin:24px 0 0;font-size:14px}.primary{background:#111;color:white;text-decoration:none;padding:10px 16px;border-radius:10px;font-weight:600}.primary:hover{background:#333}footer{font-size:11px;color:var(--muted);padding-bottom:20px}
+@media(max-width:560px){header{padding-top:18px;padding-bottom:14px}main{padding-top:22px}.grid article{padding:13px 12px}.grid p{font-size:13px}.grid h2{font-size:13px}.date{font-size:11px}.intro{margin-bottom:18px}}
 @media(max-width:340px){.grid{grid-template-columns:1fr}.grid article:nth-child(odd){border-right:0}.grid article:nth-child(3){border-bottom:1px solid var(--line)}}
 </style>
 </head>
 <body>
-<header><span class="brand">Concordia · Informe de Dirección</span><time class="date" datetime="2026-12-02">2 dic. 2026</time></header>
+<header><span class="brand">Concordia · Informe de Dirección</span><time class="date" datetime="2026-12-14">14 dic. 2026</time></header>
 <main>
-<h1>Cada venta puede enseñar a Concordia cómo generar la siguiente.</h1>
-<p class="priority">Autonomous Ad Intelligence · Primera versión funcional</p>
-<p class="intro">Concordia ya podrá empezar a generar publicidad a partir de la inteligencia de compra, comparar estrategias y consultar la aplicación remotamente. La primera versión utiliza datos sintéticos. La siguiente utilizará datos reales, incluida la trazabilidad de las decisiones de compra de los prospectos y la publicación de anuncios en plataformas digitales.</p>
+<h1>Concordia aprende de cada venta y reúne su información en una sola fuente.</h1>
+<p class="intro">Dos proyectos avanzan en paralelo: <strong>Inteligencia comercial</strong>, que explica por qué unos visitantes compran y otros no, y <strong>Unificación de datos</strong>, que reúne NetSuite, Zoho y el archivo en papel en una fuente consultable. Todo se prueba en un ambiente local; nada se publica, se envía ni se escribe en los sistemas de operación sin autorización.</p>
 <section class="grid" aria-label="Resumen ejecutivo">
-<article><h2>Inteligencia comercial</h2><p>Identifica qué distingue a quienes compran de quienes abandonan y qué condiciones del mercado acompañan sus decisiones. Cada desarrollo requiere una estrategia diferente.</p></article>
-<article><h2>Publicidad original</h2><p>Crea anuncios específicos para cada desarrollo o una campaña semanal completa a partir de lo aprendido sobre los compradores.</p></article>
-<article><h2>Impacto esperado</h2><p>Buscar más ventas con menor inversión, identificando qué publicidad conviene conservar, mejorar o sustituir.</p></article>
-<article><h2>Siguiente decisión</h2><p>Vincular cada anuncio con las conversaciones y decisiones de sus prospectos, incorporar fotografías autorizadas y conectar las plataformas publicitarias. Habilitar el acceso corporativo.</p></article>
+<article><h2>Inteligencia comercial</h2><p>Analizamos a las 1,239 personas que visitaron un desarrollo desde mayo, con sus compras confirmadas en NetSuite y, desde el sábado, sus conversaciones reales de WhatsApp. Cotizar en la visita es la señal más fuerte de compra, y quien deja de contestar después de la visita compra menos de la mitad que quien sigue en contacto.</p></article>
+<article><h2>Unificación de datos</h2><p>TI desplegó el fin de semana la infraestructura en AWS, con cifrado, almacenamiento privado y bitácora de accesos. Los documentos digitalizados en NetSuite ya se pueden ligar a su cliente o a su orden de venta, y Archivo mantiene el 30 de diciembre como meta para terminar la digitalización.</p></article>
+<article><h2>Impacto esperado</h2><p>Más ventas con la misma inversión: cotizar en cada visita, recuperar a tiempo a quien se enfría y consultar en segundos el expediente completo de cada cliente.</p></article>
+<article><h2>Siguientes decisiones</h2><p>Autorizar dos pruebas comerciales con grupo de control: un mensaje de Dirección Comercial a quien quedó en silencio y la cotización proactiva. En Unificación, confirmar la retención cero de datos y cerrar las pruebas de seguridad para procesar la primera muestra de 1,000 documentos.</p></article>
 </section>
-<section class="daily" aria-label="Avance diario"><h2>Avance</h2><a href="detalle.html#dia-26">Jue 26 · Proteger la operación</a><a href="detalle.html#dia-27">Vie 27 · Anticipar consecuencias</a><a href="detalle.html#dia-30">Lun 30 · Aprender de las ventas</a><a href="detalle.html#dia-01">Mar 1 · Entender las decisiones de compra</a><a href="detalle.html#dia-02">Mié 2 · Inteligencia que crea publicidad</a><a href="detalle.html#dia-03">Jue 3 · Rastrear el origen de cada venta</a><a href="detalle.html#dia-04">Vie 4 · Una sola verdad para decidir</a><a href="detalle.html#dia-07">Lun 7 · Reconstruir el camino del comprador</a><a href="detalle.html#dia-08">Mar 8 · Un lugar para decidir con inteligencia</a><a href="detalle.html#dia-09">Mié 9 · Saber por qué compran</a><a href="detalle.html#dia-10">Jue 10 · De los hallazgos a las decisiones</a></section>
-<nav class="links" aria-label="Consultar más información"><a class="primary" href="panorama.html">Ver panorama completo</a><a href="panorama.html#realidad">Situación actual y objetivo</a><a href="panorama.html#plan-semanal">Plan semanal</a><a href="panorama.html#ciclo">Mapa interactivo</a><a href="detalle.html">Bitácora de trabajo</a></nav>
+<nav class="links" aria-label="Consultar más información"><a class="primary" href="detalle.html">Ver bitácora de trabajo</a></nav>
 </main>
-<footer>Cierre del 2 de diciembre de 2026. Impacto comercial pendiente de validación.</footer>
+<footer>Corte del 14 de diciembre de 2026. Impacto comercial pendiente de validación.</footer>
 </body>
 </html>
